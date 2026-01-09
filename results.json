@@ -1,0 +1,177 @@
+{
+    "total_findings": 34,
+    "risk": "high",
+    "findings": [
+        {
+            "url": "https://775-213-2177.caribbeanstrategy.gov.co/",
+            "title": "Carleton Password & Account Management",
+            "snippet": "Manage Your Password. Change Password, Update Profile, and more \u00b7 Forgotten Password \u00b7 Forgotten Username \u00b7 Password Policy. Duo Two-Factor Authentication (?)."
+        },
+        {
+            "url": "https://microdatos.minambiente.gov.co/index.php/auth/forgot_password",
+            "title": "Forgot password",
+            "snippet": "Forgot password. Please enter your email address so we can send you an email to reset your password. Email Address. National Data Archive."
+        },
+        {
+            "url": "https://supersolidaria.gov.co/en/admin/help/phpass",
+            "title": "Password Compatibility",
+            "snippet": "About. The Password Compatibility module provides the password checking algorithm for user accounts created with Drupal prior to version 10.1.0."
+        },
+        {
+            "url": "https://www.esesanbenitoabad.gov.co/login/reset-password",
+            "title": "Reset your password",
+            "snippet": "Reset your password. If your email address is associated with an active profile in our system, you will be sent instructions."
+        },
+        {
+            "url": "http://www.ideam.gov.co/en/web/ecosistemas/estadisticas-incendios?p_p_id=164&p_p_lifecycle=0&p_p_state=pop_up&p_p_mode=view&_164_struts_action=%2Flogin%2Fforgot_password",
+            "title": "Forgot Password",
+            "snippet": "Screen Name (Required). Text to Identify Refresh CAPTCHA. Text Verification (Required). Next. Sign In \u00b7 OpenID."
+        },
+        {
+            "url": "https://correo2.metrosalud.gov.co/wbreatheo/12109WG/qrepairf/42854W08G5/pwd+civil+engineer.pdf",
+            "title": "Pwd Civil Engineer",
+            "snippet": "Pwd Civil Engineer. Unemployed Engineer? Then Become P.W.D. Contractor. Unemployed graduate and diploma holders in Civil /Electrical Engineering who have ..."
+        },
+        {
+            "url": "https://redcol.minciencias.gov.co/Record/RCUC2_1b6ba0009fd5b1c4a27e607c78a05ff4/Details",
+            "title": "Staff View: Selecting the most suitable classification algorithm for ...",
+            "snippet": "The number of people with dementia (PwD) is increasing dramatically. PwD exhibit impairments of reasoning, memory, and thought that require some form of self\u2010 ..."
+        },
+        {
+            "url": "https://repositorio.gestiondelriesgo.gov.co:8443/bitstream/handle/20.500.11762/19883/DRM_Programs%28WorldBank_2011%29.pdf?sequence=1&isAllowed=y",
+            "title": "Disaster Risk Management Programs for Priority Countries",
+            "snippet": "... PwD. 2009\u20132011. Us $500,000. 4. Review, revise and promote building codes. Priority activities: \u2013 Review the draft building codes and identify potential areas ..."
+        },
+        {
+            "url": "https://correo2.metrosalud.gov.co/cshiverg/8T0208J/rbelongw/4T851226J6/pwd+civil+engineer.pdf",
+            "title": "Pwd Civil Engineer",
+            "snippet": "Department of Public Works popularly known as PWD is one of the departments under the control of. Government of West Bengal. Under PWD, the Public Works and ..."
+        },
+        {
+            "url": "https://www.banrep.gov.co/sites/default/files/publicaciones/archivos/borra479.pdf",
+            "title": "Testing a DSGE model and its partner database - Cloudfront.net",
+            "snippet": "by L Mahadeva \u00b7 2008 \u00b7 Cited by 24 \u2014 PWD t and XWD t . The problem of a consumer in this world market is therefore: max. PW GDP t. W GDPt \u2212. P exp t. St. Et \u2212 PWD t. XWD t. s.t. W ..."
+        },
+        {
+            "url": "https://concejomunicipalchia.gov.co/backup/cantoto/wp-config-sample.txt",
+            "title": "wp-config-sample.txt",
+            "snippet": "... DB_PASSWORD', 'password_here' ); // /** Database hostname */ // define( 'DB_HOST', 'localhost' ); // /** Database charset to use in creating database tables ..."
+        },
+        {
+            "url": "https://back.hackathon.amb.gov.co/main.py",
+            "title": "https://back.hackathon.amb.gov.co/main.py",
+            "snippet": "... DB_PASSWORD']) return conn # Open a cursor to perform database operations app = Flask(__name__) application = app CORS(app) # Auth config by token-bearer ..."
+        },
+        {
+            "url": "https://lions.infipereira.gov.co/en/terraform-read-environment-variables.html",
+            "title": "Terraform Read Environment Variables - Printable",
+            "snippet": "Db_password:$ {var.db_password} export the environment variable. Environment variables can also modify terraform's behavior. Whether to evaluate the value of ..."
+        },
+        {
+            "url": "https://correo2.metrosalud.gov.co/nrejectj/9I3824M/bnoticev/8I74148M57/introductory+korn+shell+programming+with+sybase+utilities.pdf",
+            "title": "Introductory Korn Shell Programming With Sybase Utilities",
+            "snippet": "isql -U$DB_USER -P$DB_PASS -S$DB_SERVER -D$DB_NAME EOF $SQL_QUERY GO EOF. RET_CODE=$? if [[ $RET_CODE -ne 0 ]]; then echo \"Error executing SQL query. Return ..."
+        },
+        {
+            "url": "https://concejomunicipalchia.gov.co/backup/cantoto/wp-config-sample.txt",
+            "title": "wp-config-sample.txt",
+            "snippet": "... DB_USER', 'username_here' ); // /** Database password */ // define( 'DB_PASSWORD', 'password_here' ); // /** Database hostname */ // define( 'DB_HOST ..."
+        },
+        {
+            "url": "https://madsigestion.minambiente.gov.co/files/mod_documentos/documentos/I-A-GTI-04/I-A-GTI-04_V2_copia_controlada.pdf",
+            "title": "Instructivo para la elaboraci\u00f3n de manuales de despliegue",
+            "snippet": "DB_USER=admin. DB_PASS=123456. 5. Guarde los cambios: En nano, presione Ctrl+X para salir y luego ingrese Y para guardar los cambios. 3.6. Configuraciones de ..."
+        },
+        {
+            "url": "https://observatoriomujeres.gov.co/archivos/Publicaciones/Publicacion_151.pdf",
+            "title": "Documento de dise\u00f1o y definici\u00f3n arquitect\u00f3nica OCM V2",
+            "snippet": "ALTER SERVER ROLE [processadmin] ADD MEMBER @DB_USER@. GO. De las sentencias anteriores, sustituya @DB_USER@ por el usuario de base de datos."
+        },
+        {
+            "url": "https://correo2.metrosalud.gov.co/oassessl/4099P7V/bnoticem/1782P4988V/manual+api+google+maps.pdf",
+            "title": "Access Free Manual Api Google Maps",
+            "snippet": "api_key = \"YOUR_API_KEY\" # Replace with your actual API key address = \"1600 Amphitheatre Parkway, Mountain View, CA\" url = f\"https://maps.googleapis.com ..."
+        },
+        {
+            "url": "https://bart.ideam.gov.co/smbyc/Evaluacion%20Exactitud%20Tematica/Evaluacion%20exactitud%20Tematica%20cambio%20en%20la%20superficie%20de%20Bosque%202022_2023.pdf",
+            "title": "Proyecto \u201cRealizar el c\u00e1lculo y an\u00e1lisis de la exactitud ...",
+            "snippet": "... api_key=06da105ff5cd493ab05068a0e8a99810, los cuales fueron desplegados para los periodos de an\u00e1lisis. \u27a2 El plugin de QGIS QuickMapServices: que permite el ..."
+        },
+        {
+            "url": "https://and.gov.co/sites/default/files/2022-09/Anexo-T%C3%A9cnico-X-ROAD-27012020.pdf",
+            "title": "ANEXO T\u00c9CNICO X-ROAD",
+            "snippet": "api_key: type: apiKey name: api_key in: header. Page 127. Proceso: Servicios Ciudadanos Digitales. Anexo t\u00e9cnico X-ROAD. Versi\u00f3n: 1.0. 127 schemas: Order: type ..."
+        },
+        {
+            "url": "https://herramientas.datos.gov.co/usos/accidentalidad-vial-municipio-de-candelaria-valle",
+            "title": "Accidentalidad Vial Municipio de Candelaria, Valle",
+            "snippet": "genai.configure(api_key=\"TU KEY API\") model = genai.GenerativeModel(\"gemini-1.5-flash\") try: df = pd.read_csv(url) datos = df ..."
+        },
+        {
+            "url": "https://bart.ideam.gov.co/smbyc/Evaluacion%20Exactitud%20Tematica/Evaluacion%20exactitud%20Tematica%20Superficie%20de%20Bosque%202022.pdf",
+            "title": "Proyecto \u201cRealizar el c\u00e1lculo y an\u00e1lisis de la exactitud ...",
+            "snippet": "... api_key=06da105ff5cd493ab05068a0e8a99810, los cuales fueron desplegados para los periodos de an\u00e1lisis. \u27a2 ESRI, BING, GOOGLE: El plugin de QGIS ..."
+        },
+        {
+            "url": "https://correo2.metrosalud.gov.co/gplungec/5CO8590/nrepairy/5CO2578005/arcgis+api+for+javascript.pdf",
+            "title": "Arcgis Api For Javascript Read Only",
+            "snippet": "esriConfig.apiKey = \"YOUR_API_KEY\"; // Replace with your API key const map = new Map( basemap: \"topo-vector\". ); const view = new MapView(. Arcgis Api For ..."
+        },
+        {
+            "url": "https://mapas.bogota.gov.co/api/",
+            "title": "Mapas Bogot\u00e1 API",
+            "snippet": "apikey. required. string. Example: apikey= Ingrese la API Key entregada por IDECA. query. string. Example: query=CRA 30 25 90. Direcci\u00f3n a geocodificar. LATITUD."
+        },
+        {
+            "url": "https://www.superfinanciera.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=1062983",
+            "title": "https://www.superfinanciera.gov.co/loader.php?lSer...",
+            "snippet": "Previo a cualquier petici\u00f3n sobre un recurso, el administrador del servidor entrega el apikey al cliente, al momento de realizar las peticiones el cliente ..."
+        },
+        {
+            "url": "https://and.gov.co/sites/default/files/2022-09/Anexo-T%C3%A9cnico-X-ROAD-27012020.pdf",
+            "title": "ANEXO T\u00c9CNICO X-ROAD",
+            "snippet": "type: apiKey name: api_key in: header. Page 127. Proceso: Servicios Ciudadanos Digitales. Anexo t\u00e9cnico X-ROAD. Versi\u00f3n: 1.0. 127 schemas: Order: type: object."
+        },
+        {
+            "url": "https://www.museonacional.gov.co/micrositios2/2025/Bicentenario/php/subscribe.php?ID=2348&ContentTypeId=",
+            "title": "https://www.museonacional.gov.co/micrositios2/2025...",
+            "snippet": "... apiKey); curl_setopt($ch, CURLOPT_HTTPHEADER, array('Content-Type: application/json')); curl_setopt($ch, CURLOPT_RETURNTRANSFER, true); curl_setopt($ch ..."
+        },
+        {
+            "url": "https://antiguo.igac.gov.co/sites/all/modules/contrib/oauth/oauth_common.module",
+            "title": "https://antiguo.igac.gov.co/sites/all/modules/cont...",
+            "snippet": "$menu['oauth/access_token'] = array( 'page callback ... access_token', array('absolute' => TRUE))), ), ), ), ); return $xrds ..."
+        },
+        {
+            "url": "https://www.minsalud.gov.co/ihce/Manuales/Manual_de_operaciones_interoperabilidad_IHCE_V1_2.pdf",
+            "title": "MANUAL DE OPERACIONES",
+            "snippet": "\"access_token\": \"...\",. \"token_type\": \"Bearer\",. \"expires_in\": 3599. } Tabla 3. El cliente obtiene un access_token como respuesta y usarlo como."
+        },
+        {
+            "url": "https://www.mintic.gov.co/portal/715/articles-273733_recurso_2.pdf",
+            "title": "Anexo 2 Gu\u00eda para la Vinculaci\u00f3n y Uso de los Servicios ...",
+            "snippet": "o Access_Token recibido anteriormente por medio del header. o Authorization Bearer. El sistema de informaci\u00f3n de la entidad deber\u00e1 recibir ..."
+        },
+        {
+            "url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/resolucion_mintic_2160_2020.htm",
+            "title": "Resoluci\u00f3n 2160 de 2020 MTIC - Normativa - MinTIC",
+            "snippet": "La librer\u00eda construir\u00e1 la petici\u00f3n GET al servicio web enviando el token. Access_Token recibido anteriormente por medio del header. Authorization Bearer. El ..."
+        },
+        {
+            "url": "https://gobiernodigital.mintic.gov.co/692/articles-161275_Anexo2_Resolucion_2160_2020.pdf",
+            "title": "Anexo 2 Gu\u00eda para la Vinculaci\u00f3n y Uso de los Servicios ...",
+            "snippet": "librer\u00eda construir\u00e1 la petici\u00f3n GET al servicio web enviando el token. Access_Token recibido anteriormente por medio del header. Authorization ..."
+        },
+        {
+            "url": "https://cell3d.maternoinfantil.gov.co/venv/lib/python3.9/site-packages/flask/config.py",
+            "title": "https://cell3d.maternoinfantil.gov.co/venv/lib/pyt...",
+            "snippet": "... SECRET_KEY = 'development key' app.config.from_object(__name__) In both cases (loading from any Python file or loading from modules), only uppercase keys ...",
+            "score": 5
+        },
+        {
+            "url": "https://www.santamarta.gov.co/node/1947?page=16166&emulatemode=2",
+            "title": "\u201cParque de la Equidad se construy\u00f3 con especificaciones ...",
+            "snippet": "... Begin Rsa Private Key Mii Sexy teen tan pantyhose playing with herself Ronda Rousey Nude Leak All Girl Massage Porno Pale Milf Anal Masturbation bathroom ..."
+        }
+    ]
+}
